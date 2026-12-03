@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-oem-installation-mode: oem installation mode component model.
 //!
 //! Real implementation: modes, events, validation, deterministic storage.

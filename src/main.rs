@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-oem-installation-mode — CLI over the persistent mode store.
 //!
 //! Commands:

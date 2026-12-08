@@ -8,3 +8,7 @@ description = "SigmaOS oem-installation-mode component - installer"
 [lib]
 name = "oem_installation_mode"
 path = "src/lib.rs"
+
+[[bin]]
+name = "SigmaOS-oem-installation-mode"
+path = "src/main.rs"

@@ -1,6 +1,6 @@
 ---
 name: sigmaos-oem-installation-mode-maintenance
-description: Maintain SigmaOS-oem-installation-mode (system): OEM Installation Mode
+description: "Maintain SigmaOS-oem-installation-mode (system): OEM Installation Mode"
 ---
 
 # SigmaOS-oem-installation-mode Maintenance & Parity Skill

@@ -7,7 +7,7 @@ description = "OEM Installation Mode"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-oem-installation-mode", "sigmaos-oem-installation-mode"]
 depends_on = []
 
 [maturity]

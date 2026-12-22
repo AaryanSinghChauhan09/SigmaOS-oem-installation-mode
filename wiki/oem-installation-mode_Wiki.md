@@ -4,7 +4,7 @@ OEM Installation Mode
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `SigmaOS-oem-installation-mode`, `sigmaos-oem-installation-mode`
 - **Maturity:** Implemented
 - **Language:** rust
 

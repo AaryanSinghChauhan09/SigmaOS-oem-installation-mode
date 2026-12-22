@@ -3,7 +3,7 @@ name = "SigmaOS-oem-installation-mode"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS oem-installation-mode component - installer"
+description = "OEM Installation Mode"
 
 [lib]
 name = "oem_installation_mode"

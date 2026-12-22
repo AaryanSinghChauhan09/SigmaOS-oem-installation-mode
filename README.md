@@ -1,6 +1,6 @@
 # SigmaOS-oem-installation-mode
 
-- **Description:** OEM Installation Mode
+- **Description:** OEM / factory-mode detection.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~110 non-empty LOC
 - **Tests:** `tests/` present

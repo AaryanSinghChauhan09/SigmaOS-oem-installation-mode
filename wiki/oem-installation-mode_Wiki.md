@@ -1,6 +1,6 @@
 # SigmaOS-oem-installation-mode Component Wiki
 
-OEM Installation Mode
+OEM / factory-mode detection.
 
 ## Component contract
 

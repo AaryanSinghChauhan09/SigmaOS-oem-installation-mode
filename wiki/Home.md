@@ -1,10 +1,10 @@
 # SigmaOS-oem-installation-mode
 
-OEM Installation Mode
+OEM / factory-mode detection.
 
 ## Overview
 
-`SigmaOS-oem-installation-mode` — OEM Installation Mode. It follows the fleet-wide
+`SigmaOS-oem-installation-mode` — OEM / factory-mode detection.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

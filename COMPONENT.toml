@@ -3,7 +3,7 @@ name = "SigmaOS-oem-installation-mode"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "OEM Installation Mode"
+description = "OEM / factory-mode detection."
 upstream = []
 
 [contract]

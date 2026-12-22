@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** OEM Installation Mode
+- **Description:** OEM / factory-mode detection.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-oem-installation-mode` · Version `0.1.0` · Kind `installer` · Category `Installer`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

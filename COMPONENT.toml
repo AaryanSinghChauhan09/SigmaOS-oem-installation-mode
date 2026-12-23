@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "OEM / factory-mode detection."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]

@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-oem-installation-mode` code, tests, m
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "SigmaOS-oem-installation-mode", "sigmaos-oem-installation-mode" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
